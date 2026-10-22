@@ -14,7 +14,7 @@
 | Репозиторий backend | [study-ai-assistant/backend](https://github.com/study-ai-assistant/backend) |
 | Репозиторий mobile | [study-ai-assistant/mobile](https://github.com/study-ai-assistant/mobile) |
 | Wiki mobile | [Wiki mobile](https://github.com/study-ai-assistant/mobile/wiki) |
-| Макеты Figma | ЗАПОЛНИТЬ: ссылка на Figma-проект (ответственный: руководитель проекта) |
+| Макеты Figma | https://www.figma.com/files/team/1694800261717735751/folder/675075499?fuid=1694797516314601758 |
 | Правила работы с кодом | [CONTRIBUTING.md](https://github.com/study-ai-assistant/backend/blob/main/CONTRIBUTING.md) |
 
 ## Сроки
